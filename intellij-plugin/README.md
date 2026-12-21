@@ -104,7 +104,7 @@ We target the previous stable major IntelliJ IDEA release, the current stable ma
 
 The current supported lines are **2026.1 / 2026.2 / 2026.3 (final)**, including retained support for 261. The plugin is compiled against the oldest supported line and Plugin Verifier checks every supported line in local builds, CI, and release builds. Compatibility verification does not replace manual UI smoke testing, especially for previews.
 
-The verification matrix also checks the 2026.3.1 EAP (263.8311.30) alongside the stable 263 build. This does not change the advertised compatibility range.
+The verification matrix checks stable IntelliJ IDEA builds 2026.1.5, 2026.2.4, and 2026.3.2. Updating a patch version in the matrix does not change the advertised compatibility range.
 
 Maintain the pinned versions and build bounds together in `gradle.properties`: `ideaBaselineVersion` is the oldest supported line used for compilation and verification; `ideaVerificationVersions` is a comma-separated list of all additional supported versions. `ideaSinceBuild` and `ideaUntilBuild` define the advertised compatibility range. Pins keep builds reproducible; they are not resolved dynamically to an untested future release.
 
